@@ -1,0 +1,7 @@
+The Earth orbits the Sun.:true
+Cats have five legs.:false
+Water boils at 100 degrees celsius.:true
+The sun is a planet.:false
+Humans can breathe underwater.:false
+A giraffe is the tallest land animal.:true
+Whales are fish.:false
